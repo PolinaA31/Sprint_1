@@ -2,7 +2,7 @@ class Tester:
 
     def __init__(self, name): # добавила self
         self.name = name # добавила self, чтобы бралось значение конкретного объекта
-        self.deadline = True # добавила self, чтобы бралось значение конкретного объекта
+        
 
     def work_hard(self, deadline=True):
         if deadline: # убрала self, чтобы бралось значение? передаваемое методу
